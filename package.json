@@ -1,1 +1,0 @@
-{"name":"locadora-digital","version":"1.0.0","private":true,"engines":{"node":">=22.13"},"scripts":{"start":"node --no-warnings server.js","test":"node --no-warnings teste/api.test.js","demo":"node demo/montar.js"}}
